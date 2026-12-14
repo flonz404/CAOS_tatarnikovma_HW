@@ -1,0 +1,8 @@
+/hotel_server
+/hotel_client
+/hotel_observer
+/build/
+/results/
+/cmake-build-*/
+/.idea/
+__pycache__/
